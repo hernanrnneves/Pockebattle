@@ -1,0 +1,81 @@
+.registro-main {
+  max-width: 400px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+ 
+.registro-titulo {
+  text-align: center;
+  margin-bottom: 24px;
+}
+ 
+.registro-grupo {
+  display: flex;
+  margin-bottom: 16px;
+  align-items: center;
+}
+
+.registro-grupo:last-of-type {
+  margin-bottom: 24px;
+}
+
+.registro-label {
+  width: 120px;
+  font-weight: bold;
+}
+
+.registro-input {
+  flex: 1;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.registro-boton {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  background-color: #2f2f2f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.registro-boton:hover {
+  background-color: #e61515;
+}
+
+.registro-boton:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.registro-errores {
+  color: red;
+  margin-bottom: 16px;
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+
+.registro-mensaje {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.registro-mensaje.exito {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.registro-mensaje.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+ 
